@@ -1,0 +1,26 @@
+body {
+    background-color: aqua;
+}
+
+.header-title {
+    text-align: center;
+}
+
+.paragraph {
+    text-align: center;
+}
+
+.aboutme {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px;
+    background-color: #3498db;
+    color: white;
+}
+.about-title {
+    text-align: center;
+}
+.para-about {
+    text-align: center;
+}
